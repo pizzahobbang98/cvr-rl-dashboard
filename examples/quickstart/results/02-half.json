@@ -1,0 +1,22 @@
+{
+  "name": "학습률 절반",
+  "question": "학습률을 절반으로 줄이면 로봇이 더 자주 일어날까?",
+  "protocol": "stand-v1",
+  "version": "example-v1",
+  "config": {"learning_rate": 0.0005},
+  "eval_seeds": [0, 1, 2, 3],
+  "runs": [
+    {"seed": 7, "episodes": [
+      {"condition": "평지", "case": 0, "metrics": {"success_rate": 100}},
+      {"condition": "평지", "case": 1, "metrics": {"success_rate": 100}},
+      {"condition": "평지", "case": 2, "metrics": {"success_rate": 100}},
+      {"condition": "평지", "case": 3, "metrics": {"success_rate": 0}}
+    ]},
+    {"seed": 8, "episodes": [
+      {"condition": "평지", "case": 0, "metrics": {"success_rate": 100}},
+      {"condition": "평지", "case": 1, "metrics": {"success_rate": 100}},
+      {"condition": "평지", "case": 2, "metrics": {"success_rate": 0}},
+      {"condition": "평지", "case": 3, "metrics": {"success_rate": 100}}
+    ]}
+  ]
+}

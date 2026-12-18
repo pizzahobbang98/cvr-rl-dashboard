@@ -1,0 +1,4 @@
+env_id,episode_id,step,time_s,q,target,error,reward_tracking,reward_total
+0,0,49,0.98,0,0,0,1,1
+0,0,50,1.00,0,0.8,0.8,0.36,0.36
+0,0,51,1.02,0.08,0.8,0.72,0.4816,0.4816

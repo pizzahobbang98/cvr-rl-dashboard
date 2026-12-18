@@ -1,0 +1,29 @@
+.fc-picker,.fc-remote{display:flex;flex-direction:column;gap:9px;min-width:0}
+.fc-picker .fc-main{min-height:44px;align-self:flex-start;gap:9px}
+.fc-picker .fc-hint,.fc-picker .fc-remote,.fc-picker details>summary{font-size:13px;line-height:1.55;color:#536579}
+.fc-picker details>summary{width:fit-content;cursor:pointer;font-weight:500}
+.fc-picker .fc-remote{padding:12px;border:1px solid #dce1ed;border-radius:10px;margin-top:7px}
+.fc-picker .fc-address{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.fc-picker .fc-address input{min-width:min(155px,100%);flex:1}
+.fc-picker .fc-folders{max-height:200px;overflow:auto}
+.fc-picker .fc-folders button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:none;color:inherit;overflow-wrap:anywhere;cursor:pointer;border:0;padding:8px;border-radius:6px}
+.fc-picker .fc-folders svg{flex-shrink:0}
+.fc-picker .fc-folders button:hover{background:#e4edf5}
+.fc-local{min-width:0;display:flex;flex-direction:column;gap:10px;border:1px solid #ccd8e5;border-radius:12px;padding:12px;background:#f7f9fc;color:#263950;font-size:14px}
+.fc-local .fc-places,.fc-local .fc-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.fc-local .fc-places button{font-size:13px;min-height:30px;padding:4px 9px}
+.fc-local .fc-places [aria-pressed=true]{background:#deebff;color:#194896;border-color:#aecbfb}
+.fc-local .fc-address>input{padding:7px 10px;border-radius:7px;border:1px solid #cdd7e3;background:white;color:#203448;height:36px;font:inherit}
+.fc-local .fc-address label{display:flex;flex-direction:row;align-items:center;gap:6px;width:auto;white-space:nowrap;font-size:13px}
+.fc-local .fc-address label input{flex:none;width:16px;height:16px;min-width:0}
+.fc-local .fc-folders{background:white;border:1px solid #dce5ef;min-height:65px;max-height:min(29vh,260px);border-radius:8px;padding:4px}
+.fc-local .fc-folders button{font-size:14px;white-space:pre-wrap;min-height:35px}
+.fc-local .fc-folders button svg{color:#316bbb;fill:#e0ecff}
+.fc-local .fc-folders span{display:block;padding:10px;color:#526578}
+.fc-local [role=alert]{color:#a33726;overflow-wrap:anywhere}
+.fc-local .fc-actions>span{flex:1;min-width:70px;overflow-wrap:anywhere;font-weight:500}
+.fc-local .fc-location{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.fc-local .fc-location strong{display:flex;align-items:center;gap:7px;font-size:15px}
+.fc-local .fc-location button{font-size:13px;min-height:32px}
+.fc-local [role=status]{font-size:13px;line-height:1.5;color:#475b72}
+.mi-connect .fc-local .fc-folders{max-height:min(38vh,340px)}

@@ -1,0 +1,10 @@
+{
+  "project": "PROJECT_ID",
+  "protocol": "v1",
+  "script": "examples/research/adapter.py",
+  "sources": [],
+  "defaults": {"rate": 0.25},
+  "parameters": ["rate"],
+  "gpu": false,
+  "eval_gpu": false
+}

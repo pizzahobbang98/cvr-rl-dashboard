@@ -1,0 +1,24 @@
+.rx .rx-report{padding:22px 26px}
+.rx-export{display:flex;gap:6px;flex-wrap:wrap}
+.rx-export .rx-btn{font-size:13px;padding:5px 10px;min-height:34px;white-space:nowrap;gap:5px;background:white}
+.rx-report-context{margin-top:8px;color:var(--muted);font-size:15px}
+.rx-report-focal{margin:18px 0 14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 20px;border-block:1px solid var(--line);padding:15px 0}
+.rx-report-focal strong{font-size:19px;letter-spacing:-.015em}
+.rx-report-focal .rx-small{margin-left:8px}
+.rx-report-list{display:flex;flex-wrap:wrap;gap:10px 30px}
+.rx-report-list>div{display:flex;gap:14px;flex:1 1 310px;font-size:15px}
+.rx-report-list b{white-space:nowrap}
+.rx-report-meta{margin:14px 0 4px}
+.rx-report-plot{overflow:auto;margin-top:10px}
+.rx-report-plot img{display:block;max-width:900px;width:100%;margin:auto}
+.rx-report details summary::-webkit-details-marker{display:none}
+.rx-report details summary{list-style:none;display:inline-flex;gap:6px;align-items:center}
+.rx-report details[open] summary svg{transform:rotate(180deg)}
+@media(max-width:660px){
+ .rx .rx-report{padding:16px}
+ .rx-export{width:100%;gap:4px}
+ .rx-export .rx-btn{min-height:38px;font-size:13px;flex:1 1 auto;padding:4px 8px}
+ .rx-export .rx-btn svg{display:none}
+ .rx-report-focal strong{font-size:17px}
+ .rx-report-focal .rx-small{display:block;margin:3px 0 0}
+}

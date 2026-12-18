@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "policy_id": "REPLACE_WITH_LOCAL_POLICY_ID",
+  "model_sha256": "REPLACE_WITH_SHA256_OF_THE_ONNX_USED",
+  "metadata": {"name": "합성 예제 · 목표 각도 추종", "reward_semantics": "recorded_contribution"},
+  "trace": "trace.csv",
+  "signal_specs": {
+    "q": {"display_name": "관절 각도", "unit": "rad", "joint": "hinge", "quantity": "position", "provenance": "synthetic"},
+    "target": {"display_name": "목표 각도", "unit": "rad", "joint": "hinge", "quantity": "target", "provenance": "synthetic"},
+    "error": {"display_name": "추종 오차", "unit": "rad", "joint": "hinge", "quantity": "error", "provenance": "synthetic"}
+  },
+  "robot": {
+    "urdf": "arm.urdf",
+    "joints": [{"name": "hinge", "label": "회전축", "position": "q", "target": "target", "error": "error"}]
+  },
+  "events": [{"env": "0", "episode": "0", "step": 50, "label": "목표 변경"}],
+  "sensor_frames": [],
+  "media": []
+}

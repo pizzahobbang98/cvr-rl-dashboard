@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<robot name="example_arm">
+  <link name="base">
+    <visual>
+      <origin xyz="0 0 0.04"/>
+      <geometry><box size="0.36 0.28 0.08"/></geometry>
+      <material name="slate"><color rgba="0.22 0.31 0.42 1"/></material>
+    </visual>
+  </link>
+  <link name="arm">
+    <visual>
+      <origin xyz="0 0 0.23"/>
+      <geometry><box size="0.075 0.08 0.46"/></geometry>
+      <material name="blue"><color rgba="0.12 0.48 0.86 1"/></material>
+    </visual>
+  </link>
+  <joint name="hinge" type="revolute">
+    <parent link="base"/><child link="arm"/>
+    <origin xyz="0 0 0.11"/><axis xyz="0 1 0"/>
+    <limit lower="-1" upper="1" effort="5" velocity="10"/>
+  </joint>
+</robot>
